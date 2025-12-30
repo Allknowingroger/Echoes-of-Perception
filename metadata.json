@@ -1,0 +1,5 @@
+{
+  "name": "Echoes of Perception",
+  "description": "An immersive journaling tool that splits narrative into 'Grounding Voice' and 'Sensory Archive' streams, visualizing the duality of internal experience using the Gemini API.",
+  "requestFramePermissions": []
+}
